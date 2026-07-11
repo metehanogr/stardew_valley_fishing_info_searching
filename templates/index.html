@@ -8,7 +8,7 @@
         content="width=device-width, initial-scale=1.0"
     >
 
-    <title>Stardew Valley Balık Arama</title>
+    <title>Stardew Valley Fish Searcing</title>
 
     <link
         rel="stylesheet"
@@ -21,10 +21,10 @@
     <main class="container">
 
         <header class="page-header">
-            <h1>🎣 Stardew Valley Balık Arama Motoru</h1>
+            <h1>🎣 Stardew Valley Fish Seaching Web</h1>
 
             <p>
-                Balık adı, mevsim, konum, hava durumu veya kategori ara.
+                fish name, seasons, location, weather or a category.
             </p>
         </header>
 
@@ -43,7 +43,7 @@
 
             {% if search_text %}
                 <a href="/" class="clear-button">
-                    Temizle
+                    Clear All
                 </a>
             {% endif %}
 
@@ -55,14 +55,14 @@
 
                 {% if search_text %}
                     <h2>
-                        “{{ search_text }}” arama sonuçları
+                        “{{ search_text }}” seaching results
                     </h2>
                 {% else %}
-                    <h2>Tüm Balıklar</h2>
+                    <h2>All Fishes</h2>
                 {% endif %}
 
                 <span>
-                    {{ fishes | length }} sonuç
+                    {{ fishes | length }} result
                 </span>
 
             </div>
@@ -78,34 +78,34 @@
                             <h3>{{ fish["fish_name"] }}</h3>
 
                             <p>
-                                {{ fish["description"] or "Açıklama yok" }}
+                                {{ fish["description"] or "No Description" }}
                             </p>
 
                             <div class="fish-information">
 
                                 <p>
-                                    <strong>Konum:</strong>
-                                    {{ fish["where_to_catch"] or "Bilgi yok" }}
+                                    <strong>Location:</strong>
+                                    {{ fish["where_to_catch"] or "No Information" }}
                                 </p>
 
                                 <p>
-                                    <strong>Mevsim:</strong>
-                                    {{ fish["season"] or "Bilgi yok" }}
+                                    <strong>Season:</strong>
+                                    {{ fish["season"] or "No Information" }}
                                 </p>
 
                                 <p>
-                                    <strong>Saat:</strong>
-                                    {{ fish["time"] or "Bilgi yok" }}
+                                    <strong>Time:</strong>
+                                    {{ fish["time"] or "No Information" }}
                                 </p>
 
                                 <p>
-                                    <strong>Hava:</strong>
-                                    {{ fish["weather"] or "Bilgi yok" }}
+                                    <strong>Weather:</strong>
+                                    {{ fish["weather"] or "No Information" }}
                                 </p>
 
                                 <p>
-                                    <strong>Kategori:</strong>
-                                    {{ fish["category"] or "Bilgi yok" }}
+                                    <strong>Category:</strong>
+                                    {{ fish["category"] or "No Information" }}
                                 </p>
 
                             </div>
@@ -119,8 +119,8 @@
             {% else %}
 
                 <div class="empty-result">
-                    <h3>Balık bulunamadı.</h3>
-                    <p>Başka bir kelimeyle arama yap.</p>
+                    <h3>Fish not found.</h3>
+                    <p>Search using another word.</p>
                 </div>
 
             {% endif %}
